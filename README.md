@@ -90,7 +90,7 @@ sh tools/deploy.sh preview   # private preview link
 sh tools/deploy.sh           # live site
 ```
 
-The script runs the tests first and only uploads `index.html`, `_headers`, `css`, `fonts` and `js`.
+The script runs the tests first and only uploads `index.html`, `_headers`, `_routes.json`, `css`, `fonts` and `js`; `functions/` counts visitors server-side.
 
 The page doesn't load anything from any other site. Fonts and three.js are served from the same place as the game, so the content security policy in `_headers` only allows `'self'`.
 
